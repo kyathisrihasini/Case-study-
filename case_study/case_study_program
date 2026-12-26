@@ -5,9 +5,9 @@ void main()
     int choice;
     printf("Enter current account balance: ");
     scanf("%f", &balance);
-    printf("\nATM Menu");
-    printf("1. Balance Inquiry\n 2. Cash Withdrawal\n3. Cash Deposit\n");
-    printf("Enter your choice");
+    printf("\nATM Menu\n");
+    printf("1. Balance Inquiry\n2. Cash Withdrawal\n3. Cash Deposit\n");
+    printf("Enter your choice: ");
     scanf("%d", &choice);
     switch (choice)
     {
